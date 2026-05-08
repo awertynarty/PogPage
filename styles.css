@@ -1,0 +1,18 @@
+h1 {
+    font-family: "Lucida Handwriting",cursive;
+}
+p {
+    font-family: Papyrus,fantasy;
+}
+button {
+    color: #000000;
+    background-color: #FF0000;
+}
+button:hover {
+    color: #FFFFFF;
+    background-color: #AA0000;
+}
+button:active {
+    color: #FFFFFF;
+    background-color: #110000;
+}
